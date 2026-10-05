@@ -226,6 +226,45 @@ Used to determine whether requests from networkRequest are restricted by CORs.
 
 ***
 
+### mintPoToken()
+
+> **mintPoToken**(`origin`, `contentBinding`, `overrides?`): `Promise`\<`string`\>
+
+Mint a proof-of-origin token on `origin`, bound to `contentBinding`.
+
+Some sites only serve their media in full to a client that can show a
+token from the site's own anti-abuse check, and that check only works on
+the site's own origin, which a plugin never runs on. AudioGata mints the
+token there for you (through the InfoGata extension) and returns it.
+
+Supported origins and what to bind to:
+- `https://www.youtube.com`: the video id.
+
+The first call can take several seconds; later calls are fast. Rejects
+when minting is not available: no extension, an AudioGata or extension
+version without it, an origin it has no support for, or an invalid
+binding. Fall back to whatever the site accepts without a token.
+
+#### Parameters
+
+##### origin
+
+`string`
+
+##### contentBinding
+
+`string`
+
+##### overrides?
+
+[`PoTokenOverrides`](PoTokenOverrides.md)
+
+#### Returns
+
+`Promise`\<`string`\>
+
+***
+
 ### onCanParseUrl()?
 
 > `optional` **onCanParseUrl**(`url`, `type`): `Promise`\<`boolean`\>

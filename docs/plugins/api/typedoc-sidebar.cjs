@@ -178,6 +178,11 @@ const typedocSidebar = {
         },
         {
           type: "doc",
+          id: "../plugins/api/interfaces/PoTokenOverrides",
+          label: "PoTokenOverrides"
+        },
+        {
+          type: "doc",
           id: "../plugins/api/interfaces/SearchAlbumResult",
           label: "SearchAlbumResult"
         },

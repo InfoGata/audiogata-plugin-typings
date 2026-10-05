@@ -23,6 +23,27 @@ declare global {
      */
     networkRequest: typeof fetch;
     /**
+     * Mint a proof-of-origin token on `origin`, bound to `contentBinding`.
+     *
+     * Some sites only serve their media in full to a client that can show a
+     * token from the site's own anti-abuse check, and that check only works on
+     * the site's own origin, which a plugin never runs on. AudioGata mints the
+     * token there for you (through the InfoGata extension) and returns it.
+     *
+     * Supported origins and what to bind to:
+     * - `https://www.youtube.com`: the video id.
+     *
+     * The first call can take several seconds; later calls are fast. Rejects
+     * when minting is not available: no extension, an AudioGata or extension
+     * version without it, an origin it has no support for, or an invalid
+     * binding. Fall back to whatever the site accepts without a token.
+     */
+    mintPoToken(
+      origin: string,
+      contentBinding: string,
+      overrides?: PoTokenOverrides
+    ): Promise<string>;
+    /**
      * Used to determine whether requests from networkRequest are restricted by CORs.
      */
     isNetworkRequestCorsDisabled(): Promise<boolean>;
@@ -486,6 +507,21 @@ declare global {
     url: string;
     height?: number;
     width?: number;
+  }
+
+  /**
+   * Replacements for values a site may change faster than the extension can
+   * ship an update. Leave them out unless the defaults stop working.
+   */
+  interface PoTokenOverrides {
+    /**
+     * The key that identifies the site to its integrity token exchange.
+     */
+    requestKey?: string;
+    /**
+     * Path, on the minting origin, of the integrity token exchange.
+     */
+    integrityTokenPath?: string;
   }
 
   interface NotificationMessage {

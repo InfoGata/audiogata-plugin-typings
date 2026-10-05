@@ -36,6 +36,7 @@
 - [PlaylistTracksResult](interfaces/PlaylistTracksResult.md)
 - [PlayTrackRequest](interfaces/PlayTrackRequest.md)
 - [PluginInfo](interfaces/PluginInfo.md)
+- [PoTokenOverrides](interfaces/PoTokenOverrides.md)
 - [SearchAlbumResult](interfaces/SearchAlbumResult.md)
 - [SearchAllResult](interfaces/SearchAllResult.md)
 - [SearchArtistResult](interfaces/SearchArtistResult.md)
