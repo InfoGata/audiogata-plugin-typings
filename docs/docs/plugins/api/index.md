@@ -1,10 +1,4 @@
----
-id: "index"
-title: "@infogata/audiogata-plugin-typings"
-sidebar_label: "Exports"
-sidebar_position: 0.5
-custom_edit_url: null
----
+# @infogata/audiogata-plugin-typings
 
 ## Interfaces
 
@@ -16,6 +10,8 @@ custom_edit_url: null
 - [ArtistAlbumRequest](interfaces/ArtistAlbumRequest.md)
 - [ArtistAlbumsResult](interfaces/ArtistAlbumsResult.md)
 - [ArtistInfo](interfaces/ArtistInfo.md)
+- [ArtistTopTracksRequest](interfaces/ArtistTopTracksRequest.md)
+- [ArtistTopTracksResult](interfaces/ArtistTopTracksResult.md)
 - [Filter](interfaces/Filter.md)
 - [FilterInfo](interfaces/FilterInfo.md)
 - [FilterOption](interfaces/FilterOption.md)
@@ -25,17 +21,22 @@ custom_edit_url: null
 - [GetTrackRequest](interfaces/GetTrackRequest.md)
 - [GetTrackUrlRequest](interfaces/GetTrackUrlRequest.md)
 - [ImageInfo](interfaces/ImageInfo.md)
+- [LibraryTracksRequest](interfaces/LibraryTracksRequest.md)
+- [LoginCallbackRequest](interfaces/LoginCallbackRequest.md)
+- [LoginRequest](interfaces/LoginRequest.md)
+- [LoginResponse](interfaces/LoginResponse.md)
 - [LookupTrackRequest](interfaces/LookupTrackRequest.md)
 - [Manifest](interfaces/Manifest.md)
 - [ManifestOptions](interfaces/ManifestOptions.md)
 - [NotificationMessage](interfaces/NotificationMessage.md)
 - [PageInfo](interfaces/PageInfo.md)
-- [PlayTrackRequest](interfaces/PlayTrackRequest.md)
 - [Playlist](interfaces/Playlist.md)
 - [PlaylistInfo](interfaces/PlaylistInfo.md)
 - [PlaylistTrackRequest](interfaces/PlaylistTrackRequest.md)
 - [PlaylistTracksResult](interfaces/PlaylistTracksResult.md)
+- [PlayTrackRequest](interfaces/PlayTrackRequest.md)
 - [PluginInfo](interfaces/PluginInfo.md)
+- [PoTokenOverrides](interfaces/PoTokenOverrides.md)
 - [SearchAlbumResult](interfaces/SearchAlbumResult.md)
 - [SearchAllResult](interfaces/SearchAllResult.md)
 - [SearchArtistResult](interfaces/SearchArtistResult.md)
@@ -43,29 +44,20 @@ custom_edit_url: null
 - [SearchRequest](interfaces/SearchRequest.md)
 - [SearchResult](interfaces/SearchResult.md)
 - [SearchTrackResult](interfaces/SearchTrackResult.md)
+- [SortOption](interfaces/SortOption.md)
+- [SyncDownloadRequest](interfaces/SyncDownloadRequest.md)
+- [SyncDownloadResponse](interfaces/SyncDownloadResponse.md)
+- [SyncUploadRequest](interfaces/SyncUploadRequest.md)
+- [SyncUploadResponse](interfaces/SyncUploadResponse.md)
 - [Track](interfaces/Track.md)
 - [UserPlaylistRequest](interfaces/UserPlaylistRequest.md)
 
 ## Type Aliases
 
-### FilterType
-
-Ƭ **FilterType**: ``"radio"`` \| ``"select"`` \| ``"text"``
-
-___
-
-### ParseUrlType
-
-Ƭ **ParseUrlType**: ``"playlist"`` \| ``"track"``
-
-___
-
-### Theme
-
-Ƭ **Theme**: ``"dark"`` \| ``"light"`` \| ``"system"``
+- [FilterType](type-aliases/FilterType.md)
+- [ParseUrlType](type-aliases/ParseUrlType.md)
+- [Theme](type-aliases/Theme.md)
 
 ## Variables
 
-### application
-
-• `Const` **application**: [`Application`](interfaces/Application.md)
+- [application](variables/application.md)

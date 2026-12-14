@@ -1,23 +1,17 @@
----
-id: "ArtistInfo"
-title: "Interface: ArtistInfo"
-sidebar_label: "ArtistInfo"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: ArtistInfo
 
 ## Properties
 
-### apiId
+### apiId?
 
-• `Optional` **apiId**: `string`
+> `optional` **apiId**: `string`
 
 Id of the artist
 
-___
+***
 
 ### name
 
-• **name**: `string`
+> **name**: `string`
 
 Name of artist

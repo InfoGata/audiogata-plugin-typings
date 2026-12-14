@@ -1,13 +1,7 @@
----
-id: "GetLyricsResponse"
-title: "Interface: GetLyricsResponse"
-sidebar_label: "GetLyricsResponse"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: GetLyricsResponse
 
 ## Properties
 
 ### lyrics
 
-• **lyrics**: `string`
+> **lyrics**: `string`

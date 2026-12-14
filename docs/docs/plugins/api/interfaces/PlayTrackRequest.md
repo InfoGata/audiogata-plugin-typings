@@ -1,25 +1,19 @@
----
-id: "PlayTrackRequest"
-title: "Interface: PlayTrackRequest"
-sidebar_label: "PlayTrackRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: PlayTrackRequest
 
 ## Properties
 
-### apiId
+### apiId?
 
-• `Optional` **apiId**: `string`
+> `optional` **apiId**: `string`
 
-___
+***
 
-### seekTime
+### seekTime?
 
-• `Optional` **seekTime**: `number`
+> `optional` **seekTime**: `number`
 
-___
+***
 
-### source
+### source?
 
-• `Optional` **source**: `string`
+> `optional` **source**: `string`

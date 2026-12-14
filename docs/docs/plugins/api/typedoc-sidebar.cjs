@@ -8,247 +8,247 @@ const typedocSidebar = {
       items: [
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Album",
+          id: "plugins/api/interfaces/Album",
           label: "Album"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/AlbumTrackRequest",
+          id: "plugins/api/interfaces/AlbumTrackRequest",
           label: "AlbumTrackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/AlbumTracksResult",
+          id: "plugins/api/interfaces/AlbumTracksResult",
           label: "AlbumTracksResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Application",
+          id: "plugins/api/interfaces/Application",
           label: "Application"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Artist",
+          id: "plugins/api/interfaces/Artist",
           label: "Artist"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ArtistAlbumRequest",
+          id: "plugins/api/interfaces/ArtistAlbumRequest",
           label: "ArtistAlbumRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ArtistAlbumsResult",
+          id: "plugins/api/interfaces/ArtistAlbumsResult",
           label: "ArtistAlbumsResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ArtistInfo",
+          id: "plugins/api/interfaces/ArtistInfo",
           label: "ArtistInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ArtistTopTracksRequest",
+          id: "plugins/api/interfaces/ArtistTopTracksRequest",
           label: "ArtistTopTracksRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ArtistTopTracksResult",
+          id: "plugins/api/interfaces/ArtistTopTracksResult",
           label: "ArtistTopTracksResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Filter",
+          id: "plugins/api/interfaces/Filter",
           label: "Filter"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/FilterInfo",
+          id: "plugins/api/interfaces/FilterInfo",
           label: "FilterInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/FilterOption",
+          id: "plugins/api/interfaces/FilterOption",
           label: "FilterOption"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/GetLyricsRequest",
+          id: "plugins/api/interfaces/GetLyricsRequest",
           label: "GetLyricsRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/GetLyricsResponse",
+          id: "plugins/api/interfaces/GetLyricsResponse",
           label: "GetLyricsResponse"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/GetSearchSuggestionsRequest",
+          id: "plugins/api/interfaces/GetSearchSuggestionsRequest",
           label: "GetSearchSuggestionsRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/GetTrackRequest",
+          id: "plugins/api/interfaces/GetTrackRequest",
           label: "GetTrackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/GetTrackUrlRequest",
+          id: "plugins/api/interfaces/GetTrackUrlRequest",
           label: "GetTrackUrlRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ImageInfo",
+          id: "plugins/api/interfaces/ImageInfo",
           label: "ImageInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/LibraryTracksRequest",
+          id: "plugins/api/interfaces/LibraryTracksRequest",
           label: "LibraryTracksRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/LoginCallbackRequest",
+          id: "plugins/api/interfaces/LoginCallbackRequest",
           label: "LoginCallbackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/LoginRequest",
+          id: "plugins/api/interfaces/LoginRequest",
           label: "LoginRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/LoginResponse",
+          id: "plugins/api/interfaces/LoginResponse",
           label: "LoginResponse"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/LookupTrackRequest",
+          id: "plugins/api/interfaces/LookupTrackRequest",
           label: "LookupTrackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Manifest",
+          id: "plugins/api/interfaces/Manifest",
           label: "Manifest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/ManifestOptions",
+          id: "plugins/api/interfaces/ManifestOptions",
           label: "ManifestOptions"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/NotificationMessage",
+          id: "plugins/api/interfaces/NotificationMessage",
           label: "NotificationMessage"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PageInfo",
+          id: "plugins/api/interfaces/PageInfo",
           label: "PageInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Playlist",
+          id: "plugins/api/interfaces/Playlist",
           label: "Playlist"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PlaylistInfo",
+          id: "plugins/api/interfaces/PlaylistInfo",
           label: "PlaylistInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PlaylistTrackRequest",
+          id: "plugins/api/interfaces/PlaylistTrackRequest",
           label: "PlaylistTrackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PlaylistTracksResult",
+          id: "plugins/api/interfaces/PlaylistTracksResult",
           label: "PlaylistTracksResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PlayTrackRequest",
+          id: "plugins/api/interfaces/PlayTrackRequest",
           label: "PlayTrackRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PluginInfo",
+          id: "plugins/api/interfaces/PluginInfo",
           label: "PluginInfo"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/PoTokenOverrides",
+          id: "plugins/api/interfaces/PoTokenOverrides",
           label: "PoTokenOverrides"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchAlbumResult",
+          id: "plugins/api/interfaces/SearchAlbumResult",
           label: "SearchAlbumResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchAllResult",
+          id: "plugins/api/interfaces/SearchAllResult",
           label: "SearchAllResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchArtistResult",
+          id: "plugins/api/interfaces/SearchArtistResult",
           label: "SearchArtistResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchPlaylistResult",
+          id: "plugins/api/interfaces/SearchPlaylistResult",
           label: "SearchPlaylistResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchRequest",
+          id: "plugins/api/interfaces/SearchRequest",
           label: "SearchRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchResult",
+          id: "plugins/api/interfaces/SearchResult",
           label: "SearchResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SearchTrackResult",
+          id: "plugins/api/interfaces/SearchTrackResult",
           label: "SearchTrackResult"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SortOption",
+          id: "plugins/api/interfaces/SortOption",
           label: "SortOption"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SyncDownloadRequest",
+          id: "plugins/api/interfaces/SyncDownloadRequest",
           label: "SyncDownloadRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SyncDownloadResponse",
+          id: "plugins/api/interfaces/SyncDownloadResponse",
           label: "SyncDownloadResponse"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SyncUploadRequest",
+          id: "plugins/api/interfaces/SyncUploadRequest",
           label: "SyncUploadRequest"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/SyncUploadResponse",
+          id: "plugins/api/interfaces/SyncUploadResponse",
           label: "SyncUploadResponse"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/Track",
+          id: "plugins/api/interfaces/Track",
           label: "Track"
         },
         {
           type: "doc",
-          id: "../plugins/api/interfaces/UserPlaylistRequest",
+          id: "plugins/api/interfaces/UserPlaylistRequest",
           label: "UserPlaylistRequest"
         }
       ]
@@ -259,17 +259,17 @@ const typedocSidebar = {
       items: [
         {
           type: "doc",
-          id: "../plugins/api/type-aliases/FilterType",
+          id: "plugins/api/type-aliases/FilterType",
           label: "FilterType"
         },
         {
           type: "doc",
-          id: "../plugins/api/type-aliases/ParseUrlType",
+          id: "plugins/api/type-aliases/ParseUrlType",
           label: "ParseUrlType"
         },
         {
           type: "doc",
-          id: "../plugins/api/type-aliases/Theme",
+          id: "plugins/api/type-aliases/Theme",
           label: "Theme"
         }
       ]
@@ -280,7 +280,7 @@ const typedocSidebar = {
       items: [
         {
           type: "doc",
-          id: "../plugins/api/variables/application",
+          id: "plugins/api/variables/application",
           label: "application"
         }
       ]

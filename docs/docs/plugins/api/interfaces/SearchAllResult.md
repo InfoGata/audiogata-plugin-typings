@@ -1,31 +1,25 @@
----
-id: "SearchAllResult"
-title: "Interface: SearchAllResult"
-sidebar_label: "SearchAllResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: SearchAllResult
 
 ## Properties
 
-### albums
+### albums?
 
-• `Optional` **albums**: [`SearchAlbumResult`](SearchAlbumResult.md)
+> `optional` **albums**: [`SearchAlbumResult`](SearchAlbumResult.md)
 
-___
+***
 
-### artists
+### artists?
 
-• `Optional` **artists**: [`SearchArtistResult`](SearchArtistResult.md)
+> `optional` **artists**: [`SearchArtistResult`](SearchArtistResult.md)
 
-___
+***
 
-### playlists
+### playlists?
 
-• `Optional` **playlists**: [`SearchPlaylistResult`](SearchPlaylistResult.md)
+> `optional` **playlists**: [`SearchPlaylistResult`](SearchPlaylistResult.md)
 
-___
+***
 
-### tracks
+### tracks?
 
-• `Optional` **tracks**: [`SearchTrackResult`](SearchTrackResult.md)
+> `optional` **tracks**: [`SearchTrackResult`](SearchTrackResult.md)

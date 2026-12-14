@@ -1,31 +1,20 @@
----
-id: "SearchResult"
-title: "Interface: SearchResult"
-sidebar_label: "SearchResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: SearchResult
 
-## Hierarchy
+## Extended by
 
-- **`SearchResult`**
-
-  ↳ [`SearchTrackResult`](SearchTrackResult.md)
-
-  ↳ [`SearchArtistResult`](SearchArtistResult.md)
-
-  ↳ [`SearchAlbumResult`](SearchAlbumResult.md)
-
-  ↳ [`SearchPlaylistResult`](SearchPlaylistResult.md)
+- [`SearchTrackResult`](SearchTrackResult.md)
+- [`SearchArtistResult`](SearchArtistResult.md)
+- [`SearchAlbumResult`](SearchAlbumResult.md)
+- [`SearchPlaylistResult`](SearchPlaylistResult.md)
 
 ## Properties
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)

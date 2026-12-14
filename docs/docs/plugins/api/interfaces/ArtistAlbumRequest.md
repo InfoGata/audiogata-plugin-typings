@@ -1,19 +1,19 @@
----
-id: "ArtistAlbumRequest"
-title: "Interface: ArtistAlbumRequest"
-sidebar_label: "ArtistAlbumRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: ArtistAlbumRequest
 
 ## Properties
 
-### apiId
+### apiId?
 
-• `Optional` **apiId**: `string`
+> `optional` **apiId**: `string`
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+
+***
+
+### sortBy?
+
+> `optional` **sortBy**: `string`

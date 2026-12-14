@@ -135,7 +135,9 @@ module.exports = {
         tsconfig: "../tsconfig.json",
         disableSources: true,
         readme: "none",
-        out: "plugins/api",
+        out: "docs/plugins/api",
+        // Escape braces and angle brackets in doc comments so MDX can parse them.
+        sanitizeComments: true,
         sidebar: {
           pretty: true,
         },

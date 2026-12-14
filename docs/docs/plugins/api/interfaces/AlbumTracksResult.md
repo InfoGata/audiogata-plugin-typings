@@ -1,49 +1,41 @@
----
-id: "AlbumTracksResult"
-title: "Interface: AlbumTracksResult"
-sidebar_label: "AlbumTracksResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: AlbumTracksResult
 
-## Hierarchy
+## Extends
 
 - [`SearchTrackResult`](SearchTrackResult.md)
 
-  ↳ **`AlbumTracksResult`**
-
 ## Properties
 
-### album
+### album?
 
-• `Optional` **album**: [`Album`](Album.md)
+> `optional` **album**: [`Album`](Album.md)
 
-___
+***
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[filterInfo](SearchTrackResult.md#filterinfo)
+[`SearchTrackResult`](SearchTrackResult.md).[`filterInfo`](SearchTrackResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Track`](Track.md)[]
+> **items**: [`Track`](Track.md)[]
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[items](SearchTrackResult.md#items)
+[`SearchTrackResult`](SearchTrackResult.md).[`items`](SearchTrackResult.md#items)
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[pageInfo](SearchTrackResult.md#pageinfo)
+[`SearchTrackResult`](SearchTrackResult.md).[`pageInfo`](SearchTrackResult.md#pageinfo)

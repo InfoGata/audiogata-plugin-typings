@@ -1,39 +1,31 @@
----
-id: "SearchArtistResult"
-title: "Interface: SearchArtistResult"
-sidebar_label: "SearchArtistResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: SearchArtistResult
 
-## Hierarchy
+## Extends
 
 - [`SearchResult`](SearchResult.md)
 
-  ↳ **`SearchArtistResult`**
-
 ## Properties
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[filterInfo](SearchResult.md#filterinfo)
+[`SearchResult`](SearchResult.md).[`filterInfo`](SearchResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Artist`](Artist.md)[]
+> **items**: [`Artist`](Artist.md)[]
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[pageInfo](SearchResult.md#pageinfo)
+[`SearchResult`](SearchResult.md).[`pageInfo`](SearchResult.md#pageinfo)

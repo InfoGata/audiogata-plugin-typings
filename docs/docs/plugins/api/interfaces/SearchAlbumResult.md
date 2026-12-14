@@ -1,41 +1,35 @@
----
-id: "SearchAlbumResult"
-title: "Interface: SearchAlbumResult"
-sidebar_label: "SearchAlbumResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: SearchAlbumResult
 
-## Hierarchy
+## Extends
 
 - [`SearchResult`](SearchResult.md)
 
-  ↳ **`SearchAlbumResult`**
+## Extended by
 
-  ↳↳ [`ArtistAlbumsResult`](ArtistAlbumsResult.md)
+- [`ArtistAlbumsResult`](ArtistAlbumsResult.md)
 
 ## Properties
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[filterInfo](SearchResult.md#filterinfo)
+[`SearchResult`](SearchResult.md).[`filterInfo`](SearchResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Album`](Album.md)[]
+> **items**: [`Album`](Album.md)[]
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[pageInfo](SearchResult.md#pageinfo)
+[`SearchResult`](SearchResult.md).[`pageInfo`](SearchResult.md#pageinfo)

@@ -1,49 +1,41 @@
----
-id: "PlaylistTracksResult"
-title: "Interface: PlaylistTracksResult"
-sidebar_label: "PlaylistTracksResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: PlaylistTracksResult
 
-## Hierarchy
+## Extends
 
 - [`SearchTrackResult`](SearchTrackResult.md)
 
-  ↳ **`PlaylistTracksResult`**
-
 ## Properties
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[filterInfo](SearchTrackResult.md#filterinfo)
+[`SearchTrackResult`](SearchTrackResult.md).[`filterInfo`](SearchTrackResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Track`](Track.md)[]
+> **items**: [`Track`](Track.md)[]
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[items](SearchTrackResult.md#items)
+[`SearchTrackResult`](SearchTrackResult.md).[`items`](SearchTrackResult.md#items)
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchTrackResult](SearchTrackResult.md).[pageInfo](SearchTrackResult.md#pageinfo)
+[`SearchTrackResult`](SearchTrackResult.md).[`pageInfo`](SearchTrackResult.md#pageinfo)
 
-___
+***
 
-### playlist
+### playlist?
 
-• `Optional` **playlist**: [`PlaylistInfo`](PlaylistInfo.md)
+> `optional` **playlist**: [`PlaylistInfo`](PlaylistInfo.md)

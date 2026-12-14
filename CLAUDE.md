@@ -44,12 +44,12 @@ Because this is a published typings package that other plugin repos compile agai
 
 ## Docs site (`docs/`)
 
-Docusaurus 3 with `docusaurus-plugin-typedoc`, deployed to GitHub Pages under `/audiogata-plugin-typings/`. The API reference is generated from `../index.d.ts` on every `start`/`build`, and **the generated markdown is committed** — the established commit pattern (see `97f75da`, `88f0c1c`) is: edit `index.d.ts`, run a docs build, commit `index.d.ts` together with the regenerated files under `docs/plugins/api/`.
+Docusaurus 3 with `docusaurus-plugin-typedoc`, deployed to GitHub Pages under `/audiogata-plugin-typings/`. The API reference is generated from `../index.d.ts` on every `start`/`build`, and **the generated markdown is committed** — the established commit pattern (see `97f75da`, `88f0c1c`) is: edit `index.d.ts`, run a docs build, commit `index.d.ts` together with the regenerated files under `docs/docs/plugins/api/`.
 
-Two gotchas here:
+Notes:
 
-- The plugin's `out: "plugins/api"` resolves relative to the `docs/` site dir, so generated files land in `docs/plugins/api/` — *outside* the Docusaurus content dir (`docs/docs/`). `docs/docs/plugins/api/` is an older committed copy of the same output, left from before the output path changed, and is no longer regenerated; it is what the site content tree actually contains. Expect the two trees to diverge and check which one you are looking at.
-- Generated markdown can break the MDX parser (bare `{`/`}` in doc comments). `4f8e131` fixed this by escaping (`\{url\}`) in the committed markdown, so a doc comment containing braces may need the same treatment after regeneration.
+- The plugin's `out: "docs/plugins/api"` resolves relative to the `docs/` site dir, so generated files land in `docs/docs/plugins/api/`, inside the Docusaurus content dir. `docs/sidebars.js` loads the generated `typedoc-sidebar.cjs` from there.
+- Bare `{`/`}` in markdown breaks the MDX parser. `sanitizeComments: true` escapes them in generated pages; in hand-written pages, escape them yourself (`\{url\}`).
 
 Hand-written docs pages are `docs/docs/intro.md` and `docs/docs/plugins/{installation,plugin-manifest}.md`.
 

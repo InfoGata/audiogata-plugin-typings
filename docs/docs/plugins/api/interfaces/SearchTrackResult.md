@@ -1,43 +1,37 @@
----
-id: "SearchTrackResult"
-title: "Interface: SearchTrackResult"
-sidebar_label: "SearchTrackResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: SearchTrackResult
 
-## Hierarchy
+## Extends
 
 - [`SearchResult`](SearchResult.md)
 
-  ↳ **`SearchTrackResult`**
+## Extended by
 
-  ↳↳ [`AlbumTracksResult`](AlbumTracksResult.md)
-
-  ↳↳ [`PlaylistTracksResult`](PlaylistTracksResult.md)
+- [`ArtistTopTracksResult`](ArtistTopTracksResult.md)
+- [`AlbumTracksResult`](AlbumTracksResult.md)
+- [`PlaylistTracksResult`](PlaylistTracksResult.md)
 
 ## Properties
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[filterInfo](SearchResult.md#filterinfo)
+[`SearchResult`](SearchResult.md).[`filterInfo`](SearchResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Track`](Track.md)[]
+> **items**: [`Track`](Track.md)[]
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchResult](SearchResult.md).[pageInfo](SearchResult.md#pageinfo)
+[`SearchResult`](SearchResult.md).[`pageInfo`](SearchResult.md#pageinfo)

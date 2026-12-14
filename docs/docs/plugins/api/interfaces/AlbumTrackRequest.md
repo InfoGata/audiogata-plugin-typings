@@ -1,19 +1,13 @@
----
-id: "AlbumTrackRequest"
-title: "Interface: AlbumTrackRequest"
-sidebar_label: "AlbumTrackRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: AlbumTrackRequest
 
 ## Properties
 
-### apiId
+### apiId?
 
-• `Optional` **apiId**: `string`
+> `optional` **apiId**: `string`
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)

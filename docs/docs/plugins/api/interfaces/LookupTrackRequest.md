@@ -1,19 +1,13 @@
----
-id: "LookupTrackRequest"
-title: "Interface: LookupTrackRequest"
-sidebar_label: "LookupTrackRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: LookupTrackRequest
 
 ## Properties
 
-### artistName
+### artistName?
 
-• `Optional` **artistName**: `string`
+> `optional` **artistName**: `string`
 
-___
+***
 
 ### trackName
 
-• **trackName**: `string`
+> **trackName**: `string`

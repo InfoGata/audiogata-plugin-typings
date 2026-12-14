@@ -1,49 +1,53 @@
----
-id: "ArtistAlbumsResult"
-title: "Interface: ArtistAlbumsResult"
-sidebar_label: "ArtistAlbumsResult"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: ArtistAlbumsResult
 
-## Hierarchy
+## Extends
 
 - [`SearchAlbumResult`](SearchAlbumResult.md)
 
-  ↳ **`ArtistAlbumsResult`**
-
 ## Properties
 
-### artist
+### artist?
 
-• `Optional` **artist**: [`Artist`](Artist.md)
+> `optional` **artist**: [`Artist`](Artist.md)
 
-___
+***
 
-### filterInfo
+### filterInfo?
 
-• `Optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
+> `optional` **filterInfo**: [`FilterInfo`](FilterInfo.md)
 
 #### Inherited from
 
-[SearchAlbumResult](SearchAlbumResult.md).[filterInfo](SearchAlbumResult.md#filterinfo)
+[`SearchAlbumResult`](SearchAlbumResult.md).[`filterInfo`](SearchAlbumResult.md#filterinfo)
 
-___
+***
 
 ### items
 
-• **items**: [`Album`](Album.md)[]
+> **items**: [`Album`](Album.md)[]
 
 #### Inherited from
 
-[SearchAlbumResult](SearchAlbumResult.md).[items](SearchAlbumResult.md#items)
+[`SearchAlbumResult`](SearchAlbumResult.md).[`items`](SearchAlbumResult.md#items)
 
-___
+***
 
-### pageInfo
+### pageInfo?
 
-• `Optional` **pageInfo**: [`PageInfo`](PageInfo.md)
+> `optional` **pageInfo**: [`PageInfo`](PageInfo.md)
 
 #### Inherited from
 
-[SearchAlbumResult](SearchAlbumResult.md).[pageInfo](SearchAlbumResult.md#pageinfo)
+[`SearchAlbumResult`](SearchAlbumResult.md).[`pageInfo`](SearchAlbumResult.md#pageinfo)
+
+***
+
+### sortBy?
+
+> `optional` **sortBy**: `string`
+
+***
+
+### sortOptions?
+
+> `optional` **sortOptions**: [`SortOption`](SortOption.md)[]

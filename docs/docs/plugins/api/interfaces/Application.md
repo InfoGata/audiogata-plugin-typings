@@ -1,94 +1,96 @@
----
-id: "Application"
-title: "Interface: Application"
-sidebar_label: "Application"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: Application
 
 ## Properties
 
-### networkRequest
+### networkRequest()
 
-• **networkRequest**: (`input`: `RequestInfo` \| `URL`, `init?`: `RequestInit`) => `Promise`\<`Response`\>
-
-#### Type declaration
-
-▸ (`input`, `init?`): `Promise`\<`Response`\>
+> **networkRequest**: (`input`, `init?`) => `Promise`\<`Response`\>
 
 Make a networkRequest from parent AudioGata frame rather from plugin frame.
 
-##### Parameters
+[MDN Reference](https://developer.mozilla.org/docs/Web/API/fetch)
 
-| Name | Type |
-| :------ | :------ |
-| `input` | `RequestInfo` \| `URL` |
-| `init?` | `RequestInit` |
+#### Parameters
 
-##### Returns
+##### input
+
+`RequestInfo` | `URL`
+
+##### init?
+
+`RequestInit`
+
+#### Returns
 
 `Promise`\<`Response`\>
 
 ## Methods
 
-### addPlaylists
+### addPlaylists()
 
-▸ **addPlaylists**(`playlists`): `Promise`\<`void`\>
+> **addPlaylists**(`playlists`): `Promise`\<`void`\>
 
 Adds or updates playlists. Playlists with the same id are updated.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `playlists` | [`Playlist`](Playlist.md)[] |
+##### playlists
+
+[`Playlist`](Playlist.md)[]
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### addTracksToPlaylist
+### addTracksToPlaylist()
 
-▸ **addTracksToPlaylist**(`playlistId`, `tracks`): `Promise`\<`void`\>
+> **addTracksToPlaylist**(`playlistId`, `tracks`): `Promise`\<`void`\>
 
 Adds tracks to a playlist
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `playlistId` | `string` | id of playlist |
-| `tracks` | [`Track`](Track.md)[] | Tracks being added to playlist |
+##### playlistId
+
+`string`
+
+id of playlist
+
+##### tracks
+
+[`Track`](Track.md)[]
+
+Tracks being added to playlist
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### createNotification
+### createNotification()
 
-▸ **createNotification**(`notification`): `Promise`\<`void`\>
+> **createNotification**(`notification`): `Promise`\<`void`\>
 
 Show user a notification on the bottom left of the screen
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `notification` | [`NotificationMessage`](NotificationMessage.md) |
+##### notification
+
+[`NotificationMessage`](NotificationMessage.md)
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### endTrack
+### endTrack()
 
-▸ **endTrack**(): `Promise`\<`void`\>
+> **endTrack**(): `Promise`\<`void`\>
 
 When plugin is acting as an embedded player, used to signal that the track has end.
 
@@ -96,11 +98,11 @@ When plugin is acting as an embedded player, used to signal that the track has e
 
 `Promise`\<`void`\>
 
-___
+***
 
-### getCorsProxy
+### getCorsProxy()
 
-▸ **getCorsProxy**(): `Promise`\<`undefined` \| `string`\>
+> **getCorsProxy**(): `Promise`\<`undefined` \| `string`\>
 
 Get cors proxy configured in settings.
 
@@ -108,11 +110,11 @@ Get cors proxy configured in settings.
 
 `Promise`\<`undefined` \| `string`\>
 
-___
+***
 
-### getLocale
+### getLocale()
 
-▸ **getLocale**(): `Promise`\<`string`\>
+> **getLocale**(): `Promise`\<`string`\>
 
 Get locale configured in settings.
 
@@ -120,11 +122,11 @@ Get locale configured in settings.
 
 `Promise`\<`string`\>
 
-___
+***
 
-### getNowPlayingTracks
+### getNowPlayingTracks()
 
-▸ **getNowPlayingTracks**(): `Promise`\<[`Track`](Track.md)[]\>
+> **getNowPlayingTracks**(): `Promise`\<[`Track`](Track.md)[]\>
 
 Get the user's Now Plyaing Queue track list;
 
@@ -132,11 +134,11 @@ Get the user's Now Plyaing Queue track list;
 
 `Promise`\<[`Track`](Track.md)[]\>
 
-___
+***
 
-### getPlaylists
+### getPlaylists()
 
-▸ **getPlaylists**(): `Promise`\<[`Playlist`](Playlist.md)[]\>
+> **getPlaylists**(): `Promise`\<[`Playlist`](Playlist.md)[]\>
 
 Get the user's current playlists including tracks.
 
@@ -144,11 +146,11 @@ Get the user's current playlists including tracks.
 
 `Promise`\<[`Playlist`](Playlist.md)[]\>
 
-___
+***
 
-### getPlaylistsInfo
+### getPlaylistsInfo()
 
-▸ **getPlaylistsInfo**(): `Promise`\<[`PlaylistInfo`](PlaylistInfo.md)[]\>
+> **getPlaylistsInfo**(): `Promise`\<[`PlaylistInfo`](PlaylistInfo.md)[]\>
 
 Get the users's current playlists metadata without tracks.
 
@@ -156,11 +158,11 @@ Get the users's current playlists metadata without tracks.
 
 `Promise`\<[`PlaylistInfo`](PlaylistInfo.md)[]\>
 
-___
+***
 
-### getPluginId
+### getPluginId()
 
-▸ **getPluginId**(): `Promise`\<`string`\>
+> **getPluginId**(): `Promise`\<`string`\>
 
 Get the current plugin's id.
 
@@ -168,11 +170,11 @@ Get the current plugin's id.
 
 `Promise`\<`string`\>
 
-___
+***
 
-### getPlugins
+### getPlugins()
 
-▸ **getPlugins**(): `Promise`\<[`PluginInfo`](PluginInfo.md)[]\>
+> **getPlugins**(): `Promise`\<[`PluginInfo`](PluginInfo.md)[]\>
 
 Get user's currently installed plugins.
 
@@ -180,41 +182,41 @@ Get user's currently installed plugins.
 
 `Promise`\<[`PluginInfo`](PluginInfo.md)[]\>
 
-___
+***
 
-### getTheme
+### getTheme()
 
-▸ **getTheme**(): `Promise`\<[`Theme`](../#theme)\>
+> **getTheme**(): `Promise`\<[`Theme`](../type-aliases/Theme.md)\>
 
 Returns the user's current theme
 
 #### Returns
 
-`Promise`\<[`Theme`](../#theme)\>
+`Promise`\<[`Theme`](../type-aliases/Theme.md)\>
 
-___
+***
 
-### installPlugins
+### installPlugins()
 
-▸ **installPlugins**(`plugins`): `Promise`\<`void`\>
+> **installPlugins**(`plugins`): `Promise`\<`void`\>
 
 Open user dialog for user to optionally install plugins
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `plugins` | [`PluginInfo`](PluginInfo.md)[] |
+##### plugins
+
+[`PluginInfo`](PluginInfo.md)[]
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### isNetworkRequestCorsDisabled
+### isNetworkRequestCorsDisabled()
 
-▸ **isNetworkRequestCorsDisabled**(): `Promise`\<`boolean`\>
+> **isNetworkRequestCorsDisabled**(): `Promise`\<`boolean`\>
 
 Used to determine whether requests from networkRequest are restricted by CORs.
 
@@ -222,157 +224,235 @@ Used to determine whether requests from networkRequest are restricted by CORs.
 
 `Promise`\<`boolean`\>
 
-___
+***
 
-### onCanParseUrl
+### mintPoToken()
 
-▸ `Optional` **onCanParseUrl**(`url`, `type`): `Promise`\<`boolean`\>
+> **mintPoToken**(`origin`, `contentBinding`, `overrides?`): `Promise`\<`string`\>
+
+Mint a proof-of-origin token on `origin`, bound to `contentBinding`.
+
+Some sites only serve their media in full to a client that can show a
+token from the site's own anti-abuse check, and that check only works on
+the site's own origin, which a plugin never runs on. AudioGata mints the
+token there for you (through the InfoGata extension) and returns it.
+
+Supported origins and what to bind to:
+- `https://www.youtube.com`: the video id.
+
+The first call can take several seconds; later calls are fast. Rejects
+when minting is not available: no extension, an AudioGata or extension
+version without it, an origin it has no support for, or an invalid
+binding. Fall back to whatever the site accepts without a token.
+
+#### Parameters
+
+##### origin
+
+`string`
+
+##### contentBinding
+
+`string`
+
+##### overrides?
+
+[`PoTokenOverrides`](PoTokenOverrides.md)
+
+#### Returns
+
+`Promise`\<`string`\>
+
+***
+
+### onCanParseUrl()?
+
+> `optional` **onCanParseUrl**(`url`, `type`): `Promise`\<`boolean`\>
 
 Callback method that checks to see if url can be parsed by plugin
 so that onLookupPlaylistUrl returns results
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `url` | `string` |
-| `type` | [`ParseUrlType`](../#parseurltype) |
+##### url
+
+`string`
+
+##### type
+
+[`ParseUrlType`](../type-aliases/ParseUrlType.md)
 
 #### Returns
 
 `Promise`\<`boolean`\>
 
-___
+***
 
-### onChangeTheme
+### onChangeTheme()
 
-▸ **onChangeTheme**(`theme`): `Promise`\<`void`\>
+> **onChangeTheme**(`theme`): `Promise`\<`void`\>
 
 Callback method that is called after a users changes theme
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `theme` | [`Theme`](../#theme) |
+##### theme
+
+[`Theme`](../type-aliases/Theme.md)
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onDeepLinkMessage
+### onDeepLinkMessage()?
 
-▸ `Optional` **onDeepLinkMessage**(`message`): `Promise`\<`void`\>
+> `optional` **onDeepLinkMessage**(`message`): `Promise`\<`void`\>
 
 Callback method to return deep link messages in mobile
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `message` | `string` |
+##### message
+
+`string`
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onGetAlbumTracks
+### onGetAlbumTracks()?
 
-▸ `Optional` **onGetAlbumTracks**(`request`): `Promise`\<[`AlbumTracksResult`](AlbumTracksResult.md)\>
+> `optional` **onGetAlbumTracks**(`request`): `Promise`\<[`AlbumTracksResult`](AlbumTracksResult.md)\>
 
 Callback method that gets an albums's tracks.  Used on `/plugins/:pluginId/albums/:apiId`
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`AlbumTrackRequest`](AlbumTrackRequest.md) |
+##### request
+
+[`AlbumTrackRequest`](AlbumTrackRequest.md)
 
 #### Returns
 
 `Promise`\<[`AlbumTracksResult`](AlbumTracksResult.md)\>
 
-___
+***
 
-### onGetArtistAlbums
+### onGetArtistAlbums()?
 
-▸ `Optional` **onGetArtistAlbums**(`request`): `Promise`\<[`ArtistAlbumsResult`](ArtistAlbumsResult.md)\>
+> `optional` **onGetArtistAlbums**(`request`): `Promise`\<[`ArtistAlbumsResult`](ArtistAlbumsResult.md)\>
 
 Callback method that gets an artists's albums.  Used on `/plugins/:pluginId/artists/:apiId`
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`ArtistAlbumRequest`](ArtistAlbumRequest.md) |
+##### request
+
+[`ArtistAlbumRequest`](ArtistAlbumRequest.md)
 
 #### Returns
 
 `Promise`\<[`ArtistAlbumsResult`](ArtistAlbumsResult.md)\>
 
-___
+***
 
-### onGetLyrics
+### onGetArtistTopTracks()?
 
-▸ **onGetLyrics**(`request`): `Promise`\<[`GetLyricsResponse`](GetLyricsResponse.md)\>
+> `optional` **onGetArtistTopTracks**(`request`): `Promise`\<[`ArtistTopTracksResult`](ArtistTopTracksResult.md)\>
+
+Callback method that gets an artist's top tracks.  Used on `/plugins/:pluginId/artists/:apiId`
+
+#### Parameters
+
+##### request
+
+[`ArtistTopTracksRequest`](ArtistTopTracksRequest.md)
+
+#### Returns
+
+`Promise`\<[`ArtistTopTracksResult`](ArtistTopTracksResult.md)\>
+
+***
+
+### onGetLibraryTracks()?
+
+> `optional` **onGetLibraryTracks**(`request`): `Promise`\<[`SearchTrackResult`](SearchTrackResult.md)\>
+
+Callback method that gets user library tracks.  Used on `/plugins/:pluginId/library`
+
+#### Parameters
+
+##### request
+
+[`LibraryTracksRequest`](LibraryTracksRequest.md)
+
+#### Returns
+
+`Promise`\<[`SearchTrackResult`](SearchTrackResult.md)\>
+
+***
+
+### onGetLyrics()
+
+> **onGetLyrics**(`request`): `Promise`\<[`GetLyricsResponse`](GetLyricsResponse.md)\>
 
 Callback method to get lyrics based on a track's name and artist name
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`GetLyricsRequest`](GetLyricsRequest.md) |
+##### request
+
+[`GetLyricsRequest`](GetLyricsRequest.md)
 
 #### Returns
 
 `Promise`\<[`GetLyricsResponse`](GetLyricsResponse.md)\>
 
-___
+***
 
-### onGetPlaylistTracks
+### onGetPlaylistTracks()?
 
-▸ `Optional` **onGetPlaylistTracks**(`request`): `Promise`\<[`PlaylistTracksResult`](PlaylistTracksResult.md)\>
+> `optional` **onGetPlaylistTracks**(`request`): `Promise`\<[`PlaylistTracksResult`](PlaylistTracksResult.md)\>
 
 Callback method that gets a playlist's tracks.  Used on `/plugins/:pluginId/playlists/:apiId`
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`PlaylistTrackRequest`](PlaylistTrackRequest.md) |
+##### request
+
+[`PlaylistTrackRequest`](PlaylistTrackRequest.md)
 
 #### Returns
 
 `Promise`\<[`PlaylistTracksResult`](PlaylistTracksResult.md)\>
 
-___
+***
 
-### onGetSearchSuggestions
+### onGetSearchSuggestions()
 
-▸ **onGetSearchSuggestions**(`request`): `Promise`\<`string`[]\>
+> **onGetSearchSuggestions**(`request`): `Promise`\<`string`[]\>
 
 Callback method that returns search suggestions when a query is typed in the search bar
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`GetSearchSuggestionsRequest`](GetSearchSuggestionsRequest.md) |
+##### request
+
+[`GetSearchSuggestionsRequest`](GetSearchSuggestionsRequest.md)
 
 #### Returns
 
 `Promise`\<`string`[]\>
 
-___
+***
 
-### onGetTopItems
+### onGetTopItems()?
 
-▸ `Optional` **onGetTopItems**(): `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
+> `optional` **onGetTopItems**(): `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
 
 Callback method to return items to display on Home page.
 
@@ -380,37 +460,37 @@ Callback method to return items to display on Home page.
 
 `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
 
-___
+***
 
-### onGetTrack
+### onGetTrack()?
 
-▸ `Optional` **onGetTrack**(`request`): `Promise`\<[`Track`](Track.md)\>
+> `optional` **onGetTrack**(`request`): `Promise`\<[`Track`](Track.md)\>
 
 Callback method to get track information. Used on `/track/:id`
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`GetTrackRequest`](GetTrackRequest.md) |
+##### request
+
+[`GetTrackRequest`](GetTrackRequest.md)
 
 #### Returns
 
 `Promise`\<[`Track`](Track.md)\>
 
-___
+***
 
-### onGetTrackUrl
+### onGetTrackUrl()?
 
-▸ `Optional` **onGetTrackUrl**(`request`): `Promise`\<`string`\>
+> `optional` **onGetTrackUrl**(`request`): `Promise`\<`string`\>
 
 Callback method to get track url. Must be set to play track if onPlay is not set.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`GetTrackUrlRequest`](GetTrackUrlRequest.md) |
+##### request
+
+[`GetTrackUrlRequest`](GetTrackUrlRequest.md)
 
 #### Returns
 
@@ -418,157 +498,230 @@ Callback method to get track url. Must be set to play track if onPlay is not set
 
 Url to play
 
-___
+***
 
-### onGetUserPlaylists
+### onGetUserPlaylists()?
 
-▸ `Optional` **onGetUserPlaylists**(`request`): `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
+> `optional` **onGetUserPlaylists**(`request`): `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
 
 Callback method that gets user playlists.  Used on `/plugins/:pluginId/playlists`
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`UserPlaylistRequest`](UserPlaylistRequest.md) |
+##### request
+
+[`UserPlaylistRequest`](UserPlaylistRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
 
-___
+***
 
-### onLookupPlaylistUrl
+### onIsLoggedIn()
 
-▸ `Optional` **onLookupPlaylistUrl**(`url`): `Promise`\<[`Playlist`](Playlist.md)\>
+> **onIsLoggedIn**(): `Promise`\<`boolean`\>
+
+Callback method to check if currently logged in
+
+#### Returns
+
+`Promise`\<`boolean`\>
+
+***
+
+### onLogin()
+
+> **onLogin**(`request`): `Promise`\<`void` \| [`LoginResponse`](LoginResponse.md)\>
+
+Callback method to handle login from the host.
+When popupName is provided, the host has opened a blank popup with that
+name. Return \{ url \} to have the host navigate the popup.
+Put `state={"pluginId": <id>}` in the OAuth url so the mobile app can
+route the callback back to the right plugin.
+
+#### Parameters
+
+##### request
+
+[`LoginRequest`](LoginRequest.md)
+
+#### Returns
+
+`Promise`\<`void` \| [`LoginResponse`](LoginResponse.md)\>
+
+***
+
+### onLoginCallback()
+
+> **onLoginCallback**(`request`): `Promise`\<`void`\>
+
+Callback method to handle the OAuth callback URL relayed by the host.
+Called after the popup redirects back with the full callback URL.
+
+#### Parameters
+
+##### request
+
+[`LoginCallbackRequest`](LoginCallbackRequest.md)
+
+#### Returns
+
+`Promise`\<`void`\>
+
+***
+
+### onLogout()
+
+> **onLogout**(): `Promise`\<`void`\>
+
+Callback method to handle logout from the host
+
+#### Returns
+
+`Promise`\<`void`\>
+
+***
+
+### onLookupPlaylistUrl()?
+
+> `optional` **onLookupPlaylistUrl**(`url`): `Promise`\<[`Playlist`](Playlist.md)\>
 
 Callback method that takes a url and returns a playlist.
 Used on the `/playlists` page.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `url` | `string` |
+##### url
+
+`string`
 
 #### Returns
 
 `Promise`\<[`Playlist`](Playlist.md)\>
 
-___
+***
 
-### onLookupTrack
+### onLookupTrack()
 
-▸ **onLookupTrack**(`request`): `Promise`\<[`Track`](Track.md)\>
+> **onLookupTrack**(`request`): `Promise`\<[`Track`](Track.md)\>
 
 Callback method to lookup up track based on track information.
 It is used to convert tracks to use a different plugin.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`LookupTrackRequest`](LookupTrackRequest.md) |
+##### request
+
+[`LookupTrackRequest`](LookupTrackRequest.md)
 
 #### Returns
 
 `Promise`\<[`Track`](Track.md)\>
 
-___
+***
 
-### onLookupTrackUrls
+### onLookupTrackUrls()?
 
-▸ `Optional` **onLookupTrackUrls**(`urls`): `Promise`\<[`Track`](Track.md)[]\>
+> `optional` **onLookupTrackUrls**(`urls`): `Promise`\<[`Track`](Track.md)[]\>
 
 Callback method that takes urls and returns tracks.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `urls` | `string`[] |
+##### urls
+
+`string`[]
 
 #### Returns
 
 `Promise`\<[`Track`](Track.md)[]\>
 
-___
+***
 
-### onNowPlayingTracksAdded
+### onNowPlayingTracksAdded()?
 
-▸ `Optional` **onNowPlayingTracksAdded**(`tracks`): `Promise`\<`void`\>
+> `optional` **onNowPlayingTracksAdded**(`tracks`): `Promise`\<`void`\>
 
 Callback method to detect when new tracks got added to Now Playing queue
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tracks` | [`Track`](Track.md)[] | Tracks that got added to queue |
+##### tracks
+
+[`Track`](Track.md)[]
+
+Tracks that got added to queue
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onNowPlayingTracksChanged
+### onNowPlayingTracksChanged()?
 
-▸ `Optional` **onNowPlayingTracksChanged**(`tracks`): `Promise`\<`void`\>
+> `optional` **onNowPlayingTracksChanged**(`tracks`): `Promise`\<`void`\>
 
 Callback method to detect when tracks got changed in the Now Playing queue
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tracks` | [`Track`](Track.md)[] | Tracks that were changed in the queue |
+##### tracks
+
+[`Track`](Track.md)[]
+
+Tracks that were changed in the queue
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onNowPlayingTracksRemoved
+### onNowPlayingTracksRemoved()?
 
-▸ `Optional` **onNowPlayingTracksRemoved**(`tracks`): `Promise`\<`void`\>
+> `optional` **onNowPlayingTracksRemoved**(`tracks`): `Promise`\<`void`\>
 
 Callback method to detect when tracks got removed from Now Playing queue
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tracks` | [`Track`](Track.md)[] | Tracks that got removed to queue |
+##### tracks
+
+[`Track`](Track.md)[]
+
+Tracks that got removed to queue
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onNowPlayingTracksSet
+### onNowPlayingTracksSet()?
 
-▸ `Optional` **onNowPlayingTracksSet**(`tracks`): `Promise`\<`void`\>
+> `optional` **onNowPlayingTracksSet**(`tracks`): `Promise`\<`void`\>
 
 Callback method to detect when there is a new tracklist in the Now Playing queue
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tracks` | [`Track`](Track.md)[] | Current track list |
+##### tracks
+
+[`Track`](Track.md)[]
+
+Current track list
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onPause
+### onPause()?
 
-▸ `Optional` **onPause**(): `Promise`\<`void`\>
+> `optional` **onPause**(): `Promise`\<`void`\>
 
 Callback method to pause embedded player
 
@@ -576,29 +729,31 @@ Callback method to pause embedded player
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onPlay
+### onPlay()?
 
-▸ `Optional` **onPlay**(`track`): `Promise`\<`void`\>
+> `optional` **onPlay**(`track`): `Promise`\<`void`\>
 
 Callback method to play the track using an embedded player in the plugin.
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `track` | [`PlayTrackRequest`](PlayTrackRequest.md) | The Track to play |
+##### track
+
+[`PlayTrackRequest`](PlayTrackRequest.md)
+
+The Track to play
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onResume
+### onResume()?
 
-▸ `Optional` **onResume**(): `Promise`\<`void`\>
+> `optional` **onResume**(): `Promise`\<`void`\>
 
 Callback method to resume embedded player
 
@@ -606,242 +761,286 @@ Callback method to resume embedded player
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onSearchAlbums
+### onSearchAlbums()?
 
-▸ `Optional` **onSearchAlbums**(`request`): `Promise`\<[`SearchAlbumResult`](SearchAlbumResult.md)\>
+> `optional` **onSearchAlbums**(`request`): `Promise`\<[`SearchAlbumResult`](SearchAlbumResult.md)\>
 
 Callback method to return album search results on `/search`
 
-**`Remarks`**
-
-This method must be set for album pagination to work on the
-`/search` page
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`SearchRequest`](SearchRequest.md) |
+##### request
+
+[`SearchRequest`](SearchRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchAlbumResult`](SearchAlbumResult.md)\>
 
-___
+#### Remarks
 
-### onSearchAll
+This method must be set for album pagination to work on the
+`/search` page
 
-▸ `Optional` **onSearchAll**(`request`): `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
+***
+
+### onSearchAll()?
+
+> `optional` **onSearchAll**(`request`): `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
 
 Callback method to return search results on `/search`
 
-**`Remarks`**
-
-This method must be set for the plugin to show on the
-`/search` page
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`SearchRequest`](SearchRequest.md) |
+##### request
+
+[`SearchRequest`](SearchRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchAllResult`](SearchAllResult.md)\>
 
-___
+#### Remarks
 
-### onSearchArtists
+This method must be set for the plugin to show on the
+`/search` page
 
-▸ `Optional` **onSearchArtists**(`request`): `Promise`\<[`SearchArtistResult`](SearchArtistResult.md)\>
+***
+
+### onSearchArtists()?
+
+> `optional` **onSearchArtists**(`request`): `Promise`\<[`SearchArtistResult`](SearchArtistResult.md)\>
 
 Callback method to return artist search results on `/search`
 
-**`Remarks`**
-
-This method must be set for artist pagination to work on the
-`/search` page
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`SearchRequest`](SearchRequest.md) |
+##### request
+
+[`SearchRequest`](SearchRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchArtistResult`](SearchArtistResult.md)\>
 
-___
+#### Remarks
 
-### onSearchPlaylists
+This method must be set for artist pagination to work on the
+`/search` page
 
-▸ `Optional` **onSearchPlaylists**(`request`): `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
+***
+
+### onSearchPlaylists()?
+
+> `optional` **onSearchPlaylists**(`request`): `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
 
 Callback method to return playlist search results on `/search`
 
-**`Remarks`**
-
-This method must be set for playlist pagination to work on the
-`/search` page
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`SearchRequest`](SearchRequest.md) |
+##### request
+
+[`SearchRequest`](SearchRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchPlaylistResult`](SearchPlaylistResult.md)\>
 
-___
+#### Remarks
 
-### onSearchTracks
+This method must be set for playlist pagination to work on the
+`/search` page
 
-▸ `Optional` **onSearchTracks**(`request`): `Promise`\<[`SearchTrackResult`](SearchTrackResult.md)\>
+***
+
+### onSearchTracks()?
+
+> `optional` **onSearchTracks**(`request`): `Promise`\<[`SearchTrackResult`](SearchTrackResult.md)\>
 
 Callback method to return track search results on `/search`
 
-**`Remarks`**
-
-This method must be set for track pagination to work on the
-`/search` page
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `request` | [`SearchRequest`](SearchRequest.md) |
+##### request
+
+[`SearchRequest`](SearchRequest.md)
 
 #### Returns
 
 `Promise`\<[`SearchTrackResult`](SearchTrackResult.md)\>
 
-___
+#### Remarks
 
-### onSeek
+This method must be set for track pagination to work on the
+`/search` page
 
-▸ `Optional` **onSeek**(`time`): `Promise`\<`void`\>
+***
+
+### onSeek()?
+
+> `optional` **onSeek**(`time`): `Promise`\<`void`\>
 
 Callback method to seek time in the embedded player
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `time` | `number` | Time in seconds |
+##### time
+
+`number`
+
+Time in seconds
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onSetPlaybackRate
+### onSetPlaybackRate()?
 
-▸ `Optional` **onSetPlaybackRate**(`rate`): `Promise`\<`void`\>
+> `optional` **onSetPlaybackRate**(`rate`): `Promise`\<`void`\>
 
 Callback method to set the playback rate of the embedded player
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `rate` | `number` | Percent of rate normal play rate. min 0, max 200. |
+##### rate
+
+`number`
+
+Percent of rate normal play rate. min 0, max 200.
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onSetVolume
+### onSetVolume()?
 
-▸ `Optional` **onSetVolume**(`volume`): `Promise`\<`void`\>
+> `optional` **onSetVolume**(`volume`): `Promise`\<`void`\>
 
 Callback method to set volume of embedded player
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `volume` | `number` | Volume of player. 1 is 100% volume.  0.5 is 50%.  min 0, max 1 |
+##### volume
+
+`number`
+
+Volume of player. 1 is 100% volume.  0.5 is 50%.  min 0, max 1
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### onUiMessage
+### onSyncDownload()
 
-▸ `Optional` **onUiMessage**(`message`): `void`
+> **onSyncDownload**(`request`): `Promise`\<[`SyncDownloadResponse`](SyncDownloadResponse.md)\>
+
+Callback method to download sync data from cloud storage
+
+#### Parameters
+
+##### request
+
+[`SyncDownloadRequest`](SyncDownloadRequest.md)
+
+#### Returns
+
+`Promise`\<[`SyncDownloadResponse`](SyncDownloadResponse.md)\>
+
+***
+
+### onSyncUpload()
+
+> **onSyncUpload**(`request`): `Promise`\<[`SyncUploadResponse`](SyncUploadResponse.md)\>
+
+Callback method to upload sync data to cloud storage.
+Plugins that define both onSyncUpload and onSyncDownload can be chosen
+as the cloud sync provider in Settings.
+
+#### Parameters
+
+##### request
+
+[`SyncUploadRequest`](SyncUploadRequest.md)
+
+#### Returns
+
+`Promise`\<[`SyncUploadResponse`](SyncUploadResponse.md)\>
+
+***
+
+### onUiMessage()?
+
+> `optional` **onUiMessage**(`message`): `void`
 
 Callback method that receives parent.postMessage requests from UI frames.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `message` | `any` |
+##### message
+
+`any`
 
 #### Returns
 
 `void`
 
-___
+***
 
-### postUiMessage
+### postUiMessage()
 
-▸ **postUiMessage**(`msg`): `Promise`\<`void`\>
+> **postUiMessage**(`msg`): `Promise`\<`void`\>
 
 Sends a message to ui frames like `options`  set in `manifest.json`.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `msg` | `any` |
+##### msg
+
+`any`
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### setNowPlayingTracks
+### setNowPlayingTracks()
 
-▸ **setNowPlayingTracks**(`tracks`): `Promise`\<`void`\>
+> **setNowPlayingTracks**(`tracks`): `Promise`\<`void`\>
 
 Set the user's Now Playing Queue track list;
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `tracks` | [`Track`](Track.md)[] |
+##### tracks
+
+[`Track`](Track.md)[]
 
 #### Returns
 
 `Promise`\<`void`\>
 
-___
+***
 
-### setTrackTime
+### setTrackTime()
 
-▸ **setTrackTime**(`currentTime`): `Promise`\<`void`\>
+> **setTrackTime**(`currentTime`): `Promise`\<`void`\>
 
 When plugin is acting as an embedded player, used to show user current track time.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `currentTime` | `number` |
+##### currentTime
+
+`number`
 
 #### Returns
 

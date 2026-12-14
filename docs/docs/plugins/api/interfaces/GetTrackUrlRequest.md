@@ -1,13 +1,7 @@
----
-id: "GetTrackUrlRequest"
-title: "Interface: GetTrackUrlRequest"
-sidebar_label: "GetTrackUrlRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: GetTrackUrlRequest
 
 ## Properties
 
-### apiId
+### apiId?
 
-• `Optional` **apiId**: `string`
+> `optional` **apiId**: `string`

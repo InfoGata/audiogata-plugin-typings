@@ -1,19 +1,13 @@
----
-id: "GetLyricsRequest"
-title: "Interface: GetLyricsRequest"
-sidebar_label: "GetLyricsRequest"
-sidebar_position: 0
-custom_edit_url: null
----
+# Interface: GetLyricsRequest
 
 ## Properties
 
-### artistName
+### artistName?
 
-• `Optional` **artistName**: `string`
+> `optional` **artistName**: `string`
 
-___
+***
 
 ### trackName
 
-• **trackName**: `string`
+> **trackName**: `string`
