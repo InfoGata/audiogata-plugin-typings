@@ -44,7 +44,7 @@ Because this is a published typings package that other plugin repos compile agai
 
 ## Docs site (`docs/`)
 
-Docusaurus 3 with `docusaurus-plugin-typedoc`, deployed to GitHub Pages under `/audiogata-plugin-typings/`. The API reference is generated from `../index.d.ts` on every `start`/`build`, and **the generated markdown is committed** — the established commit pattern (see `97f75da`, `88f0c1c`) is: edit `index.d.ts`, run a docs build, commit `index.d.ts` together with the regenerated files under `docs/docs/plugins/api/`.
+Docusaurus 3 with `docusaurus-plugin-typedoc`, deployed to GitHub Pages under `/audiogata-plugin-typings/`. The API reference is generated from `../index.d.ts` on every `start`/`build` into `docs/docs/plugins/api/`, which is gitignored — never hand-edit it. Pushing to `master` publishes the site through `.github/workflows/docs.yml`; pull requests only build it.
 
 Notes:
 
